@@ -45,23 +45,6 @@ It’s built using **Python and Scikit-learn**, and combines basic NLP technique
 
 
 
-## 🏗️ Project structure
-
-├── Data/
-│   ├── Training.csv
-│   ├── Testing.csv
-│
-├── MasterData/
-│   ├── symptom_Description.csv
-│   ├── symptom_severity.csv
-│   ├── symptom_precaution.csv
-│
-├── app.py
-├── README.md
-
-
-
-
 ## ⚙️ Tech Stack
 
 * Python
